@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+    border: 10px solid black;
+}
+.item {
+    width: 120px;
+    height: 120px;
+    font-size: 8cm;
+    text-align: center;
+    border-radius: 15px;
+}
+.item-1 {
+    background-color: red;
+}
+.item-2 {
+    background-color: blue;
+}
+.item-3 {
+    background-color: green;
+}
+.item-4 {
+    background-color: yellow;
+}
